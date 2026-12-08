@@ -1,9 +1,32 @@
 <html>
+  <head>
+    <title>nøema.</title>
+  </head>
   <body>
-    <style>
-      body {
-        background-color: black;
-      }
+    <style>      
+	@media (prefers-color-scheme: dark){
+		body {
+			background:#000
+		}
+	}
+	body{
+		margin:1em auto;
+		max-width:40em;
+		padding:0 .62em 3.24em;
+		font:1.2em/1.62 sans-serif
+	}
+	h1,h2,h3 {
+		line-height:1.2
+	}
+	@media print{
+		body{
+			max-width:none
+		}
+	}
     </style>
+    <article>
+      <h1>Nøema's website.</h1>
+      <p>Hello, I'm a music artist and programmer based in Poland, I hope you'll enjoy my stuff!</p>
+    </article>
   </body>
 </html>
